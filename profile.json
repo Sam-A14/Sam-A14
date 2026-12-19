@@ -1,0 +1,143 @@
+{
+  "username": "Sam-A14",
+  "name": "Samriddhi Srivastava",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Software Engineer",
+    "AI/ML Developer",
+    "Researcher"
+  ],
+  "chips": [
+    "@Sam-A14",
+    "ex-DRDO Research Intern"
+  ],
+  "headlines": [
+    "I build full-stack apps and LLM systems end to end.",
+    "2 research papers accepted (CISES 2026, ICCISS 2027).",
+    "Shipped Yojana Saathi: live, 1,250+ tests in CI."
+  ],
+  "about": "CS & AI undergrad at GL Bajaj (2024–2028). I build full-stack products with FastAPI, Next.js and PostgreSQL, and research how well LLMs know what they don't know. Former Research Intern at DRDO HQ, rated Excellent.",
+  "now": "Looking for SWE internships · available from June 2027",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/samriddhi-srivastava",
+      "url": "https://www.linkedin.com/in/samriddhi-srivastava-4b77a7325/"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "yojana-saathi",
+      "description": "Bilingual app that checks a whole household against 12 central and UP welfare schemes. Deterministic rules engine where the LLM never decides eligibility, and every result cites an official source. 1,250+ tests in CI.",
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Gemini"
+      ],
+      "demo": "https://yojana-saathi-hazel.vercel.app"
+    },
+    {
+      "repo": "MIQ-Experiment",
+      "description": "Composite metric for LLM trustworthiness: calibration, selective abstention and uncertainty propagation, tested on Phi-3 Mini and TinyLlama. Paper accepted at CISES 2026.",
+      "tags": [
+        "Python",
+        "Hugging Face"
+      ]
+    },
+    {
+      "repo": "amazon-ml-challenge-2026-entity-resolution",
+      "description": "Business entity resolution pipeline for the Amazon ML Challenge 2026.",
+      "tags": [
+        "Python"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "label": "Python",
+      "skillicons": "py"
+    },
+    {
+      "label": "TypeScript",
+      "skillicons": "ts"
+    },
+    {
+      "label": "JavaScript",
+      "skillicons": "js"
+    },
+    {
+      "label": "Java",
+      "skillicons": "java"
+    },
+    {
+      "label": "C++",
+      "skillicons": "cpp"
+    },
+    {
+      "label": "SQL",
+      "text": "SQL",
+      "color": "#4ea3ff"
+    },
+    {
+      "label": "FastAPI",
+      "skillicons": "fastapi"
+    },
+    {
+      "label": "Next.js",
+      "skillicons": "nextjs"
+    },
+    {
+      "label": "React",
+      "skillicons": "react"
+    },
+    {
+      "label": "Tailwind CSS",
+      "skillicons": "tailwind"
+    },
+    {
+      "label": "PostgreSQL",
+      "skillicons": "postgres"
+    },
+    {
+      "label": "MySQL",
+      "skillicons": "mysql"
+    },
+    {
+      "label": "Hugging Face",
+      "simple": "huggingface",
+      "color": "#FFD21E"
+    },
+    {
+      "label": "Pandas",
+      "simple": "pandas",
+      "color": "#E70488"
+    },
+    {
+      "label": "NumPy",
+      "simple": "numpy",
+      "color": "#4DABCF"
+    },
+    {
+      "label": "Git",
+      "skillicons": "git"
+    },
+    {
+      "label": "GitHub Actions",
+      "skillicons": "githubactions"
+    },
+    {
+      "label": "pytest",
+      "simple": "pytest",
+      "color": "#0A9EDC"
+    },
+    {
+      "label": "Playwright",
+      "simple": "playwright",
+      "color": "#2EAD33"
+    }
+  ]
+}
