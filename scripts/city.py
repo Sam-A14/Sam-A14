@@ -1,5 +1,5 @@
 """Draws profile/city-3d.svg: the last 12 months of contributions as an animated 3D city,
-with repos, active days, top languages, commits, PRs and streaks. Real data from the GitHub
+with stars, forks, repos, top languages, commits, PRs and streaks. Real data from the GitHub
 GraphQL API. Standard library only.
 
 Usage: GITHUB_TOKEN=... python3 scripts/city.py <github-user> <output.svg> [--accent "#d7ff3c"]
@@ -196,15 +196,13 @@ def render(d):
 
     # stat tiles
     tiles = [("commits", d["commits"], "12 months"), ("pull requests", d["prs"], "12 months"),
-             ("active days", d["active"], "of the last 365"),
+             ("stars earned", d["stars"], "all repos"), ("forks", d["forks"], "all repos"),
              ("public repos", d["repos"], "owned"), ("best streak", d["streak"], "days in a row")]
     x0, y0, tw, th, gap = 870, 92, 142, 84, 12
     for i, (label, val, sub) in enumerate(tiles):
         x, y = x0 + (i % 2) * (tw + gap), y0 + (i // 2) * (th + gap)
-        wide = i == len(tiles) - 1 and len(tiles) % 2 == 1
-        tw_i = tw * 2 + gap if wide else tw
         b = 1.0 + i * .15
-        inner = (f'<rect x="{x}" y="{y}" width="{tw_i}" height="{th}" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>'
+        inner = (f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>'
                  f'<text x="{x + 14}" y="{y + 24}" {FONT} font-size="13" fill="#a9adc6">{label}</text>'
                  f'<text x="{x + 14}" y="{y + 74}" {MONO} font-size="10.5" fill="#6d7190">{sub}</text>')
         o.append(appear(inner, b))

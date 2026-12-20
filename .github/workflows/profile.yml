@@ -1,4 +1,4 @@
-name: Update profile city
+name: Update profile city and fish
 
 on:
   schedule:
@@ -20,10 +20,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Fish tank on the contribution graph
+        run: python3 scripts/fish.py ${{ github.repository_owner }} profile/fish.svg --accent "#d7ff3c"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "Update profile city" || exit 0
+          git commit -m "Update profile city and fish" || exit 0
           git push
